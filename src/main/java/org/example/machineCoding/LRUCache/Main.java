@@ -1,4 +1,4 @@
-package org.example.machineCoding.lruCache;
+package org.example.machineCoding.LRUCache;
 
 public class Main {
     public static void main(String[] args) {

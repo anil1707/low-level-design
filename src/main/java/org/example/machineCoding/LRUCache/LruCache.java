@@ -1,4 +1,4 @@
-package org.example.machineCoding.lruCache;
+package org.example.machineCoding.LRUCache;
 
 import java.util.HashMap;
 import java.util.Map;

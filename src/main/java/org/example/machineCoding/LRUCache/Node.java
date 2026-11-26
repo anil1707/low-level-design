@@ -1,4 +1,4 @@
-package org.example.machineCoding.lruCache;
+package org.example.machineCoding.LRUCache;
 
 public class Node {
     int val;
