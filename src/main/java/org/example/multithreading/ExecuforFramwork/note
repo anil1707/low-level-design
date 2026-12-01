@@ -1,0 +1,19 @@
+                                                    <<Interface>>
+                                                       Executor
+                                                          |
+                                                          |
+                                                     <<Interface>>
+                                                     ExecutorService
+                                                          |
+                                                          |
+                     ---------------------------------------------------------
+                     |                                                        |
+                     |                                                        |
+             ThreadPoolExecutor                                      ScheduledExecutorService
+                     |                                                         |
+                     |                                                         |
+                <<Class>>                                        -------------------------------
+             ThreadPoolExecutor                                  |                              |
+                                                                 |                              |
+                                                              <<Class>>                         <<Class>>
+                                                            ForkJoinPool                  ScheduledExecutorService

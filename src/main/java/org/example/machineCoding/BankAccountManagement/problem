@@ -1,0 +1,10 @@
+Business rules
+1. Every account must have a unique account number.
+2. Initial balance cannot be negative.
+3. Deposit amount must be greater than zero.
+4. Withdrawal amount must be greater than zero.
+5. Customers cannot withdraw more than their available balance.
+6. Transfers should deduct money from one account and credit it to another.
+7. A transfer should fail if the sender has insufficient funds.
+8. Operations on nonexistent accounts should be handled appropriately.
+9. An account cannot transfer money to itself.
